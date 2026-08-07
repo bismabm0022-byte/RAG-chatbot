@@ -1,0 +1,25 @@
+### 2. `.gitignore`
+
+```gitignore
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment Keys
+.env
+.env.local
+
+# Database / Vector Storage
+chroma_db/
+*.db
+*.sqlite3
+
+# OS Specific
+.DS_Store
+Thumbs.db
